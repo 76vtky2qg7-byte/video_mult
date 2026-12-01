@@ -22,3 +22,10 @@ CineCode (github.com/sarpstar/cinecode) требует Node.js 22+ и headless C
 - transcribe2.py — транскрипция; transcript.json / transcript.srt
 - output/cardiologist_vitaliy_01.mp4 — готовый выпуск
 - contact_sheet.jpg, qc_sheet.jpg — проверочные кадры
+
+## Delivery (Dec 1)
+- Final MP4 uploaded to temp.sh (3-day TTL, verified round-trip md5 591b38cdce757ae67552b81505201c67):
+  https://temp.sh/CbVef/cardiologist_vitaliy_01.mp4
+  (page opens a "Click here to download" form; direct binary: POST to same URL)
+- Sources archive: https://temp.sh/UdpqL/sources_archive.tar.gz
+- GitHub push blocked: no PAT in env; trycloudflare DNS not resolvable from sandbox egress.
